@@ -125,6 +125,10 @@ Now we can download Caffe. Navigate to the directory of your choice for the clon
 cd ~
 git clone https://github.com/BVLC/caffe.git
 ```
+**bogyom:***
+```Shell
+sudo apt-get install libopenblas-dev
+```
 We now install more dependencies. **Warning: This takes 10-30 minutes.**
 ```Shell
 cd caffe
@@ -140,6 +144,7 @@ vi Makefile.config
 1. Uncomment the line: `USE_CUDNN := 1`
 2. Make sure the `CUDA_DIR` correctly points to our CUDA installation.
 3. If you want the Matlab wrapper, uncomment the appropriate `MATLAB_DIR` line.
+4. **bogyom**: `BLAS := open`
 
 Now we build Caffe. **Set X to the number of CPU threads (or cores) on your machine.** Use the command `htop` to check how many CPU threads you have.
 ```Shell
