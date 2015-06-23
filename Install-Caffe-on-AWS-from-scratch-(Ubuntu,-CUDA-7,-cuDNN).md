@@ -125,7 +125,7 @@ Now we can download Caffe. Navigate to the directory of your choice for the clon
 cd ~
 git clone https://github.com/BVLC/caffe.git
 ```
-**bogyom:***
+**bogyom:**
 ```Shell
 sudo apt-get install libopenblas-dev
 ```
